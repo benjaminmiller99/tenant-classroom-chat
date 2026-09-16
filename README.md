@@ -60,3 +60,7 @@ Above is the happy path. The production checklist: The details below apply to Te
 
 **Tenant Classroom Chat: Realtime**
 - **Tenant Classroom Chat:** Mint **short-lived client tokens server-side** (`POST /v1/realtime/token/issue`); never ship your project key to the browser.
+
+## Further reading
+
+- [Typing Indicators Over a Channel vs Skipping Them: Chatter Trade-offs](docs/typing-indicators-over-a-channel-vs-skipping-them-gw2bcz.md)
