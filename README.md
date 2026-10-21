@@ -60,3 +60,7 @@ That was the happy path. For production, the checklist below targets Tenant Clas
 
 **Tenant Classroom Chat: Realtime**
 - **Tenant Classroom Chat:** Mint **short-lived client tokens server-side** (`POST /v1/realtime/token/issue`); never ship your project key to the browser.
+
+## Further reading
+
+- [Live Auction Realtime API: Node.js Ordering Beats Pusher Bidding Arrival](docs/live-auction-realtime-api-node-js-ordering-beats-wk0n5h.md)
